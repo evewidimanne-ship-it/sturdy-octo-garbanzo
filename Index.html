@@ -1,1 +1,147 @@
-<h1>Olá Mundo!</h1>
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sugestões de Livros</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Menu horizontal no topo */
+    nav.top-menu {
+      background-color: #2c3e50;
+      color: white;
+      padding: 15px 20px;
+    }
+
+    nav.top-menu ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav.top-menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav.top-menu a:hover {
+      color: #1abc9c;
+    }
+
+    /* Layout principal */
+    .container {
+      display: flex;
+      flex: 1;
+      flex-wrap: wrap;
+    }
+
+    /* Menu lateral */
+    nav.side-menu {
+      background-color: #34495e;
+      color: white;
+      padding: 20px;
+      width: 200px;
+      min-height: 100%;
+    }
+
+    nav.side-menu ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    nav.side-menu a {
+      color: white;
+      text-decoration: none;
+      padding: 10px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav.side-menu a:hover {
+      background-color: #1abc9c;
+      color: #2c3e50;
+    }
+
+    /* Conteúdo principal */
+    main.content {
+      flex: 1;
+      padding: 30px;
+      background-color: #ecf0f1;
+    }
+
+    main.content img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 20px;
+    }
+
+    /* Título centralizado */
+    h1 {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      nav.side-menu {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu horizontal -->
+  <nav class="top-menu">
+    <ul>
+      <li><a href="Index.html">Início</a></li>
+      <li><a href="Romance.html">Romance</a></li>
+      <li><a href="Terror.html">Terror</a></li>
+      <li><a href="Aventura.html">Aventura</a></li>
+      <li><a href="Drama.html">Drama</a></li>
+    </ul>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <div class="container">
+    
+    <!-- Menu lateral -->
+    <nav class="side-menu">
+      <ul>
+        <li><a href="Recentes.html">Recente</a></li>
+        <li><a href="Antigos.html">Antigos</a></li>
+      </ul>
+    </nav>
+
+    <!-- Conteúdo -->
+    <main class="content">
+      <h1>Sugestões de Livros</h1>
+      <p>Olá amantes da leitura, confira as melhores sugestões de livros para todos os gostos e que te levarão ao mundo da imaginação.</p>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Books_HD_%288314929977%29.jpg/640px-Books_HD_%288314929977%29.jpg" 
+           alt="Imagem de livros">
+    </main>
+
+  </div>
+
+</body>
+</html>
